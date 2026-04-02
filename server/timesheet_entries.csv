@@ -1,0 +1,54 @@
+id,user_email,user_name,work_date,minutes,hours,target_name,target_type,description
+52,e2e-1770880639480@dna.example.com,E2E Test User,2026-02-12,45,0.75,Acme Implementation,project,Bulk valid row 2
+51,e2e-1770880639480@dna.example.com,E2E Test User,2026-02-12,75,1.25,Acme Implementation,project,Bulk valid row 1
+45,e2e-1770878895245@dna.example.com,E2E Test User,2026-02-12,45,0.75,Acme Implementation,project,Bulk valid row 2
+44,e2e-1770878895245@dna.example.com,E2E Test User,2026-02-12,75,1.25,Acme Implementation,project,Bulk valid row 1
+38,e2e-1770878811579@dna.example.com,E2E Test User,2026-02-12,45,0.75,Acme Implementation,project,Bulk valid row 2
+37,e2e-1770878811579@dna.example.com,E2E Test User,2026-02-12,75,1.25,Acme Implementation,project,Bulk valid row 1
+31,e2e-1770878606306@dna.example.com,E2E Test User,2026-02-12,45,0.75,Acme Implementation,project,Bulk valid row 2
+30,e2e-1770878606306@dna.example.com,E2E Test User,2026-02-12,75,1.25,Acme Implementation,project,Bulk valid row 1
+24,e2e-1770878125430@dna.example.com,E2E Test User,2026-02-12,45,0.75,Acme Implementation,project,Bulk valid row 2
+23,e2e-1770878125430@dna.example.com,E2E Test User,2026-02-12,75,1.25,Acme Implementation,project,Bulk valid row 1
+15,e2e-1770876642002@dna.example.com,E2E Test User,2026-02-12,45,0.75,Acme Implementation,project,Bulk valid row 2
+14,e2e-1770876642002@dna.example.com,E2E Test User,2026-02-12,75,1.25,Acme Implementation,project,Bulk valid row 1
+50,e2e-1770880639480@dna.example.com,E2E Test User,2026-02-09,90,1.5,Interview,activity,Entry to edit
+49,e2e-1770880639480@dna.example.com,E2E Test User,2026-02-09,120,2.0,Interview,activity,E2E test entry
+43,e2e-1770878895245@dna.example.com,E2E Test User,2026-02-09,90,1.5,Interview,activity,Entry to edit
+42,e2e-1770878895245@dna.example.com,E2E Test User,2026-02-09,120,2.0,Interview,activity,E2E test entry
+36,e2e-1770878811579@dna.example.com,E2E Test User,2026-02-09,90,1.5,Interview,activity,Entry to edit
+35,e2e-1770878811579@dna.example.com,E2E Test User,2026-02-09,120,2.0,Interview,activity,E2E test entry
+29,e2e-1770878606306@dna.example.com,E2E Test User,2026-02-09,90,1.5,Interview,activity,Entry to edit
+28,e2e-1770878606306@dna.example.com,E2E Test User,2026-02-09,120,2.0,Interview,activity,E2E test entry
+22,e2e-1770878125430@dna.example.com,E2E Test User,2026-02-09,90,1.5,Interview,activity,Entry to edit
+21,e2e-1770878125430@dna.example.com,E2E Test User,2026-02-09,120,2.0,Interview,activity,E2E test entry
+18,admin@think41.com,Admin User,2026-02-09,60,1.0,Interview,activity,sgvg
+13,e2e-1770876642002@dna.example.com,E2E Test User,2026-02-09,90,1.5,Interview,activity,Entry to edit
+12,e2e-1770876642002@dna.example.com,E2E Test User,2026-02-09,120,2.0,Interview,activity,E2E test entry
+9,admin@think41.com,Admin User,2026-02-09,60,1.0,Acme Implementation,project,f
+6,admin@think41.com,Admin User,2026-02-09,60,1.0,Sales,activity,tc
+4,admin@think41.com,Admin User,2026-02-09,60,1.0,Globex Advisory,project,
+3,siddu.h@think41.com,Siddu H Gaddad,2026-02-09,60,1.0,Acme Implementation,project,Entry 2
+2,siddu.h@think41.com,Siddu H Gaddad,2026-02-09,60,1.0,Acme Implementation,project,Entry 1
+48,e2e-1770880639480@dna.example.com,E2E Test User,2026-02-02,60,1.0,Interview,activity,Manager approval entry
+41,e2e-1770878895245@dna.example.com,E2E Test User,2026-02-02,60,1.0,Interview,activity,Manager approval entry
+34,e2e-1770878811579@dna.example.com,E2E Test User,2026-02-02,60,1.0,Interview,activity,Manager approval entry
+27,e2e-1770878606306@dna.example.com,E2E Test User,2026-02-02,60,1.0,Interview,activity,Manager approval entry
+20,e2e-1770878125430@dna.example.com,E2E Test User,2026-02-02,60,1.0,Interview,activity,Manager approval entry
+11,e2e-1770876642002@dna.example.com,E2E Test User,2026-02-02,60,1.0,Interview,activity,Manager approval entry
+10,e2e-1770876578696@dna.example.com,E2E Test User,2026-02-02,60,1.0,Interview,activity,Manager approval entry
+8,siddu.h@think41.com,Siddu H Gaddad,2026-02-02,60,1.0,Interview,activity,qss
+7,siddu.h@think41.com,Siddu H Gaddad,2026-02-02,60,1.0,Interview,activity,
+5,siddu.h@think41.com,Siddu H Gaddad,2026-02-02,60,1.0,Acme Implementation,project,rd
+1,intern@dna.example.com,Intern User,2026-02-02,120,2.0,Acme Implementation,project,Project kickoff
+54,e2e-1770880639480@dna.example.com,E2E Test User,2026-01-26,45,0.75,Interview,activity,Previous week entry
+53,e2e-1770880639480@dna.example.com,E2E Test User,2026-01-26,30,0.5,Interview,activity,Exportable entry
+47,e2e-1770878895245@dna.example.com,E2E Test User,2026-01-26,45,0.75,Interview,activity,Previous week entry
+46,e2e-1770878895245@dna.example.com,E2E Test User,2026-01-26,30,0.5,Interview,activity,Exportable entry
+40,e2e-1770878811579@dna.example.com,E2E Test User,2026-01-26,45,0.75,Interview,activity,Previous week entry
+39,e2e-1770878811579@dna.example.com,E2E Test User,2026-01-26,30,0.5,Interview,activity,Exportable entry
+33,e2e-1770878606306@dna.example.com,E2E Test User,2026-01-26,45,0.75,Interview,activity,Previous week entry
+32,e2e-1770878606306@dna.example.com,E2E Test User,2026-01-26,30,0.5,Interview,activity,Exportable entry
+26,e2e-1770878125430@dna.example.com,E2E Test User,2026-01-26,45,0.75,Interview,activity,Previous week entry
+25,e2e-1770878125430@dna.example.com,E2E Test User,2026-01-26,30,0.5,Interview,activity,Exportable entry
+17,e2e-1770876642002@dna.example.com,E2E Test User,2026-01-26,45,0.75,Interview,activity,Previous week entry
+16,e2e-1770876642002@dna.example.com,E2E Test User,2026-01-26,30,0.5,Interview,activity,Exportable entry

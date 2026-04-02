@@ -1,0 +1,10 @@
+[
+  {"name": "Interview", "is_active": true},
+  {"name": "Off-site", "is_active": true},
+  {"name": "Training", "is_active": true},
+  {"name": "Meeting", "is_active": true},
+  {"name": "Sales", "is_active": true},
+  {"name": "Pre-sales", "is_active": true},
+  {"name": "Boot41", "is_active": true},
+  {"name": "Internal", "is_active": true}
+]
